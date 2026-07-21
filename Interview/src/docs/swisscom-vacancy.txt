@@ -1,0 +1,38 @@
+Senior Java Developer (Spring) — Swisscom DevOps Center Riga / Team Allegro
+
+Source used for SWISSCOM_QA.md (local C:\repo\career\vacancies\swisscom.txt was not in the connected GitHub workspace; reconstructed from public Allegro JD).
+
+WHO WE ARE?
+Daughter company of Swisscom. DevOps Center Riga expanding; collaboration with Switzerland.
+
+PRODUCT / TEAM:
+Allegro — large-scale application managing offers, orders and inventory for Enterprise Telco products/solutions (B2B).
+Initially large Jakarta EE monolith, extended with Spring Boot microservices.
+Runs on Swisscom infrastructure and AWS; Oracle DB, Kafka, Elasticsearch.
+Full software development lifecycle including operations.
+Agile teams distributed globally: Riga, Rotterdam, and other EU locations.
+Values: teamwork, independence, responsibility, open communication.
+
+YOU WILL:
+- Develop and operate large application for order capture, order fulfilment, product catalogue and inventory management for Swisscom Business Customers
+- Full lifecycle: refinements of business requirements → solution → code → testing → incident resolution
+- Modernisation of legacy applications and cloud-native migration
+- Collaborate with development teams, product management, suppliers
+- Sustainable implementation according to best practices
+- Work in lean-agile organisation based on SAFe
+
+REQUIREMENTS:
+- Proven Java Software Engineer experience
+- Strong Spring Boot expertise
+- CI/CD (Jenkins, GitLab CI/CD or similar)
+- Docker and Kubernetes familiarity
+- Nice: Kafka, Elasticsearch, Relational DB (Oracle)
+- Interest in challenging enterprise architectures
+- SDLC and Agile understanding
+- Eager to learn; very good written and spoken English
+
+NOTE: Living or relocation to Latvia required.
+
+Related / overlapping JDs seen publicly:
+- Java Software Developer (Allegro): Java + Spring Boot microservices + JEE (must); Docker/K8s; CI/CD; JS/Angular; Kafka, ES, Oracle; Camunda; SAFe/Scrum/Kanban/DevOps
+- DevOps Engineer (Java): Java 21+, Spring Boot, Git, Maven; SQL/NoSQL; microservices; REST; E2E/automated testing; GitLab CI/CD + Docker; CloudFoundry/AWS basics; Kafka nice-to-have
