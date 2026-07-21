@@ -15,3 +15,5 @@ Java
 [Буквы, принципы, подходы, паттерны](maintance.md)
 
 [About me](about-me.md)
+
+[Swisscom QA (Allegro)](SWISSCOM_QA.md)
